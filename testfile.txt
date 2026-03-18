@@ -1,0 +1,22 @@
+This is a test file for the SOFE3850U Computer Networks Project.
+
+This file is used to test TCP and UDP file transfer applications.
+
+It contains more than 100 bytes of data to properly test the file transfer
+protocols implemented in the project. The applications will split this file
+into chunks and transfer them across the network using either TCP (reliable)
+or UDP (connectionless) protocols.
+
+Lines in this file help verify that:
+1. Files are transferred completely
+2. Data integrity is maintained
+3. Large files can be split into multiple packets
+4. Both TCP and UDP transfer methods work correctly
+
+TCP provides reliable ordered delivery with connection management.
+UDP provides fast connectionless delivery with Protocol Data Units (PDUs).
+
+This test file demonstrates the difference between the two approaches
+and validates the correctness of both implementations.
+
+Test complete!
